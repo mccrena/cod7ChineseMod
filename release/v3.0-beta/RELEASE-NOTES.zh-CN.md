@@ -4,16 +4,23 @@
 
 ## 下载和安装
 
-**想听完整的过场配音，请把两个 ZIP 都下载。** GitHub 自动生成的 Source code 不含配音补丁。
+**[下载中文配音启动器整合包（约 227 MB）](https://github.com/mccrena/cod7ChineseMod/releases/download/v3.0-beta/BO1-Chinese-Dub-v3.0-beta-Launcher.zip)**
 
-- [战役主包（217.7 MB）](https://github.com/mccrena/cod7ChineseMod/releases/download/v3.0-beta/BO1-Chinese-Dub-v3.0-beta.zip) 包含战役对白、常驻语音及任务内剧情混音。
-- [过场扩展包（9.1 MB）](https://github.com/mccrena/cod7ChineseMod/releases/download/v3.0-beta/BO1-Chinese-Dub-v3.0-beta-Bink-Addon.zip) 包含 19 部影片的音轨补丁。
-- [SHA-256 校验值](https://github.com/mccrena/cod7ChineseMod/releases/download/v3.0-beta/SHA256SUMS.txt)
+只需这一个 ZIP，内含中文管理器、战役对白和 19 部过场影片的配音补丁。无需再下旧版两个 ZIP 或 Source code。已装齐 v3.0-beta 双包的玩家可以直接用管理器检查状态，无需重复安装。
 
-1. 使用 Windows 10/11 x64、NTFS 游戏盘，预留至少 5 GB。已测试游侠汉化 Japanese 语言槽对应的游戏文件。其他版本可能无法安装。
-2. 完全退出游戏。装过旧版的玩家请先用旧版自带的卸载器还原，先卸过场扩展，再卸主包。
-3. 两包分别完整解压。先运行主包的 `INSTALL.bat`，输入或拖入包含 `BlackOps.exe` 的游戏根目录，按回车。再对过场扩展包重复此步骤。若提示 SHA-256 不匹配，请检查游戏版本和其他 Mod，勿强行覆盖。
-4. 保留两个解压目录和游戏目录中的 `BO1-ZH-Backup-v3`。卸载时退出游戏，先运行扩展包、再运行主包的 `UNINSTALL.bat`，指定同一游戏目录。
+1. 先确认原游戏能正常进入菜单，再退出游戏。建议 Windows 10/11 x64、.NET Framework 4.8、本地 NTFS 磁盘，预留 5 GB。管理器尚未签名。
+2. 右键 ZIP 选“全部解压”，保留 Data 文件夹，双击 BO1Manager.exe。
+3. 确认自动识别的目录。找不到游戏时点“更换目录”，选择完整游戏里的 BlackOps.exe。
+4. 保持两个组件都勾选，点“安装所选”。完成后点“启动游戏”。以后也可以直接打开管理器启动。
+5. 还原时先退出游戏，勾选对应组件，点“卸载所选”。保留游戏目录中的 BO1-ZH-Backup-v3 备份。
+
+## 常见问题
+
+- **支持哪些版本？** 实测环境为 2010 年 BO1 PC 单人战役游侠汉化版，使用 Japanese 语言槽。其他版本未验证，需通过程序、运行库和资源文件校验。仅有 English 目录的版本无法直接使用。更早的配音版本请先用对应卸载器还原。
+- **提示 DLL 缺失或校验失败？** 确认选择了完整游戏目录，并用原安装来源修复文件。不要单独下载 DLL 或强行覆盖。
+- **启动后桌面变小或鼠标被锁住？** 游戏沿用本机显示设置。曾在 4K 桌面遇到游戏以 1024×768 独占全屏启动后卡住。先按 Alt + Tab 切回桌面。建议在游戏画面选项中关闭全屏，或选与桌面一致的分辨率。启动器已实测进入中文主菜单，尚未验证所有显示配置。
+
+整合包 SHA-256 为 `ccb2f1f26978d6ccfc7645e93d1719bd8dcccfe8841220df5de5963580ad825c`。旧双包及其 SHA256SUMS.txt 保留供已有用户使用。本次只更新安装和启动方式，39 个配音补丁内容未变。
 
 ## 这版更新了什么
 
